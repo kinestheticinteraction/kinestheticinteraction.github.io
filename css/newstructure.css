@@ -1178,7 +1178,7 @@ footer {
 }
 
 .copyright:after {
-    content: "© 2025 Justeen Lee | Crack Smiles with Surprise and Delight";
+    content: "© " var(--copyright-year, "2026") " Justeen Lee | Crack Smiles with Surprise and Delight";
 }
 
 /*feature-type--------------*/
