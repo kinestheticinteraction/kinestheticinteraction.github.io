@@ -43,6 +43,7 @@ function move(input) {
     setFullWidth();
     setNavLinkColor();
     setInitialNavProperty();
+    document.documentElement.style.setProperty("--copyright-year", `"${new Date().getFullYear()}"`);
     $(".copyright").wrap('<a href="http://justeenlee.com/assets/TOS.html"></a>');
 })();
 
